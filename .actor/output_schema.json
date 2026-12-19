@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Telegram Channel Scraper - Public Posts, Views & Links",
+  "description": "Telegram channel scraper that exports public posts, view counts, links and channel info (title, bio, subscribers) from t.me public previews. No login needed.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

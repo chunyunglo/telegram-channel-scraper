@@ -1,0 +1,217 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "invalid_input"
+      },
+      "channel": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "channel",
+        "example": "https://t.me/+abc123"
+      },
+      "channelUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "channelUrl",
+        "example": null
+      },
+      "channelTitle": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "channelTitle",
+        "example": null
+      },
+      "channelDescription": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "channelDescription",
+        "example": null
+      },
+      "channelSubscribers": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "channelSubscribers",
+        "example": null
+      },
+      "postId": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "postId",
+        "example": null
+      },
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "url",
+        "example": null
+      },
+      "date": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "date",
+        "example": null
+      },
+      "text": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "text",
+        "example": null
+      },
+      "views": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "views",
+        "example": null
+      },
+      "links": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "links",
+        "example": []
+      },
+      "mediaUrls": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "mediaUrls",
+        "example": []
+      },
+      "hasPhoto": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "hasPhoto",
+        "example": false
+      },
+      "hasVideo": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "hasVideo",
+        "example": false
+      },
+      "message": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "message",
+        "example": "Not a valid public channel. Use a username (5-32 letters, digits, underscores) or a t.me/username link; invite links are not supported"
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "channel",
+          "channelUrl",
+          "channelTitle",
+          "channelDescription",
+          "channelSubscribers",
+          "postId",
+          "url",
+          "date",
+          "text",
+          "views",
+          "links",
+          "mediaUrls",
+          "hasPhoto",
+          "hasVideo",
+          "message"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "channel": {
+            "label": "channel"
+          },
+          "channelUrl": {
+            "label": "channelUrl"
+          },
+          "channelTitle": {
+            "label": "channelTitle"
+          },
+          "channelDescription": {
+            "label": "channelDescription"
+          },
+          "channelSubscribers": {
+            "label": "channelSubscribers"
+          },
+          "postId": {
+            "label": "postId"
+          },
+          "url": {
+            "label": "url"
+          },
+          "date": {
+            "label": "date"
+          },
+          "text": {
+            "label": "text"
+          },
+          "views": {
+            "label": "views"
+          },
+          "links": {
+            "label": "links"
+          },
+          "mediaUrls": {
+            "label": "mediaUrls"
+          },
+          "hasPhoto": {
+            "label": "hasPhoto"
+          },
+          "hasVideo": {
+            "label": "hasVideo"
+          },
+          "message": {
+            "label": "message"
+          }
+        }
+      }
+    }
+  }
+}
