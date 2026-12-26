@@ -1,0 +1,153 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "description": "status",
+        "example": "invalid_input"
+      },
+      "channel": {
+        "description": "channel",
+        "example": "https://t.me/+abc123"
+      },
+      "channelUrl": {
+        "description": "channelUrl",
+        "example": null
+      },
+      "channelTitle": {
+        "description": "channelTitle",
+        "example": null
+      },
+      "channelDescription": {
+        "description": "channelDescription",
+        "example": null
+      },
+      "channelSubscribers": {
+        "description": "channelSubscribers",
+        "example": null
+      },
+      "postId": {
+        "description": "postId",
+        "example": null
+      },
+      "url": {
+        "description": "url",
+        "example": null
+      },
+      "date": {
+        "description": "date",
+        "example": null
+      },
+      "text": {
+        "description": "text",
+        "example": null
+      },
+      "views": {
+        "description": "views",
+        "example": null
+      },
+      "links": {
+        "description": "links",
+        "example": []
+      },
+      "mediaUrls": {
+        "description": "mediaUrls",
+        "example": []
+      },
+      "hasPhoto": {
+        "description": "hasPhoto",
+        "example": false
+      },
+      "hasVideo": {
+        "description": "hasVideo",
+        "example": false
+      },
+      "message": {
+        "description": "message",
+        "example": "Not a valid public channel. Use a username (5-32 letters, digits, underscores) or a t.me/username link; invite links are not supported"
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "channel",
+          "channelUrl",
+          "channelTitle",
+          "channelDescription",
+          "channelSubscribers",
+          "postId",
+          "url",
+          "date",
+          "text",
+          "views",
+          "links",
+          "mediaUrls",
+          "hasPhoto",
+          "hasVideo",
+          "message"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "channel": {
+            "label": "channel"
+          },
+          "channelUrl": {
+            "label": "channelUrl"
+          },
+          "channelTitle": {
+            "label": "channelTitle"
+          },
+          "channelDescription": {
+            "label": "channelDescription"
+          },
+          "channelSubscribers": {
+            "label": "channelSubscribers"
+          },
+          "postId": {
+            "label": "postId"
+          },
+          "url": {
+            "label": "url"
+          },
+          "date": {
+            "label": "date"
+          },
+          "text": {
+            "label": "text"
+          },
+          "views": {
+            "label": "views"
+          },
+          "links": {
+            "label": "links"
+          },
+          "mediaUrls": {
+            "label": "mediaUrls"
+          },
+          "hasPhoto": {
+            "label": "hasPhoto"
+          },
+          "hasVideo": {
+            "label": "hasVideo"
+          },
+          "message": {
+            "label": "message"
+          }
+        }
+      }
+    }
+  }
+}
