@@ -1,0 +1,53 @@
+{
+  "title": "Telegram Channel Scraper - Public Posts, Views & Links",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "channels": {
+      "title": "Channels",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Public Telegram channels to scrape (1 to 20). Accepted formats: username (durov), @username, https://t.me/username or https://t.me/s/username. Private channels, groups and invite links (t.me/+...) are not supported.",
+      "prefill": [
+        "telegram"
+      ]
+    },
+    "maxPostsPerChannel": {
+      "title": "Max posts per channel",
+      "type": "integer",
+      "editor": "number",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 500,
+      "description": "Maximum number of newest posts returned per channel (1 to 500). Each post is one billed result.",
+      "prefill": 20
+    },
+    "sinceDate": {
+      "title": "Posts since date",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional. Only return posts published on or after this UTC date, format YYYY-MM-DD (for example 2024-01-01). Leave empty for no date limit.",
+      "prefill": "2024-01-01"
+    },
+    "lastDays": {
+      "title": "Posts from the last N days",
+      "type": "integer",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 3650,
+      "description": "Optional. Only return posts from the last N days (0 to 3650). 0 means no limit. If sinceDate is also set, the more recent cut-off wins.",
+      "prefill": 0
+    },
+    "html": {
+      "title": "Page HTML (advanced, optional)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Advanced, optional. HTML of a t.me/s/<channel> page to parse instead of fetching it (requires exactly one entry in channels). Leave empty to fetch live.",
+      "prefill": ""
+    }
+  },
+  "required": [
+    "channels"
+  ]
+}
